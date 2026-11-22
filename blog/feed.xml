@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Qunovix Blog</title>
+  <link>https://qunovixtech.com/blog/</link>
+  <atom:link href="https://qunovixtech.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Guides from Qunovix Technologies, makers of everyday Android apps and puzzle games.</description>
+  <language>en</language>
+  <item>
+    <title>How to Start a Journal: A Simple Guide for Beginners</title>
+    <link>https://qunovixtech.com/blog/how-to-start-a-journal/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-start-a-journal/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Want to start journaling but don&#x27;t know where to begin? Learn how to start a journal, what to write, how long to write and how to keep the habit going.</description>
+  </item>
+  <item>
+    <title>60 Journal Prompts for Beginners (Sorted by Mood and Moment)</title>
+    <link>https://qunovixtech.com/blog/journal-prompts-for-beginners/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/journal-prompts-for-beginners/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Never stare at a blank page again. 60 easy journal prompts for beginners, sorted for good days, hard days, self-discovery, gratitude and goals.</description>
+  </item>
+  <item>
+    <title>9 Benefits of Journaling, and What the Research Actually Says</title>
+    <link>https://qunovixtech.com/blog/benefits-of-journaling/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/benefits-of-journaling/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Does journaling really help? We look at nine benefits of journaling, from clearer thinking to better memory, and what research does and doesn&#x27;t support.</description>
+  </item>
+  <item>
+    <title>How to Keep a Private Diary on Android (PIN, Pattern and Fingerprint Lock)</title>
+    <link>https://qunovixtech.com/blog/how-to-lock-a-diary-on-android/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-lock-a-diary-on-android/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Want a diary nobody else can read? Learn how to keep a private diary on Android with a PIN, pattern or fingerprint lock, plus backup and privacy tips.</description>
+  </item>
+  <item>
+    <title>How to Keep a Mood Journal (and Actually Spot Patterns)</title>
+    <link>https://qunovixtech.com/blog/mood-journal-guide/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/mood-journal-guide/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>A mood journal helps you understand why you feel the way you do. Learn a simple daily method, what to track, and how to read your mood patterns over time.</description>
+  </item>
+  <item>
+    <title>How to Keep a Gratitude Journal That Doesn&#x27;t Feel Forced</title>
+    <link>https://qunovixtech.com/blog/gratitude-journal-guide/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/gratitude-journal-guide/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Gratitude journaling works best when it&#x27;s specific. Learn how to keep a gratitude journal, see examples of good entries and get prompts for days it feels hard.</description>
+  </item>
+  <item>
+    <title>Digital vs Paper Journal: Which Is Better for You?</title>
+    <link>https://qunovixtech.com/blog/digital-vs-paper-journal/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/digital-vs-paper-journal/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Paper or app? Compare digital vs paper journals on privacy, convenience, backup, search and feel, and find out which style of journaling suits your life.</description>
+  </item>
+  <item>
+    <title>How to Journal Every Day: 10 Ways to Make It a Habit</title>
+    <link>https://qunovixtech.com/blog/how-to-journal-every-day/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-journal-every-day/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Struggling to journal consistently? These 10 practical tips help you journal every day, from tiny minimums and habit cues to reminders, streaks and backfilling.</description>
+  </item>
+  <item>
+    <title>What to Write in a Diary: 25 Ideas for Every Kind of Day</title>
+    <link>https://qunovixtech.com/blog/what-to-write-in-a-diary/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/what-to-write-in-a-diary/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Not sure what to write in your diary? Here are 25 practical ideas, from daily logs and lists to letters and memories, plus examples you can copy tonight.</description>
+  </item>
+  <item>
+    <title>How to Back Up Your Diary on Android So You Never Lose an Entry</title>
+    <link>https://qunovixtech.com/blog/back-up-diary-entries-android/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/back-up-diary-entries-android/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Journaling</category>
+    <description>Phones break and get lost. Learn how to back up your diary entries on Android, the difference between local and Google Drive backup, and how to restore safely.</description>
+  </item>
+  <item>
+    <title>How to Make a To-Do List That Actually Gets Done</title>
+    <link>https://qunovixtech.com/blog/how-to-make-a-to-do-list/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-make-a-to-do-list/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Most to-do lists grow faster than they shrink. Learn how to make a to-do list that works, with clear tasks, priorities, realistic limits and smart reminders.</description>
+  </item>
+  <item>
+    <title>The Eisenhower Matrix: How to Prioritise Tasks (With Examples)</title>
+    <link>https://qunovixtech.com/blog/eisenhower-matrix/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/eisenhower-matrix/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>The Eisenhower Matrix sorts tasks into urgent and important. Learn the four quadrants, see everyday examples and use the method with your to-do list app.</description>
+  </item>
+  <item>
+    <title>6 To-Do List Methods Compared: 1-3-5, Ivy Lee, GTD and More</title>
+    <link>https://qunovixtech.com/blog/to-do-list-methods/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/to-do-list-methods/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Compare six popular to-do list methods: 1-3-5, Ivy Lee, Eat the Frog, GTD, time blocking and Kanban. See how each works and pick the one that suits you.</description>
+  </item>
+  <item>
+    <title>How to Set Reminders on Android That Actually Go Off</title>
+    <link>https://qunovixtech.com/blog/how-to-set-reminders-on-android/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-set-reminders-on-android/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Missed a reminder that never rang? Learn how to set reliable reminders on Android, fix battery and alarm permission issues, and choose sounds you&#x27;ll notice.</description>
+  </item>
+  <item>
+    <title>How to Never Forget a Birthday Again (A Simple System)</title>
+    <link>https://qunovixtech.com/blog/never-forget-birthdays/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/never-forget-birthdays/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Forgetting birthdays is easy; remembering takes a system. Learn how to collect dates, set early reminders and plan gifts so you never miss a birthday again.</description>
+  </item>
+  <item>
+    <title>12 Shopping List Tips to Save Time and Money on Groceries</title>
+    <link>https://qunovixtech.com/blog/shopping-list-tips/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/shopping-list-tips/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>A good grocery list saves money, time and repeat trips. These 12 shopping list tips cover organising by aisle, meal planning, staples and sharing lists.</description>
+  </item>
+  <item>
+    <title>How to Stop Procrastinating: 9 Tricks Using Your To-Do List</title>
+    <link>https://qunovixtech.com/blog/stop-procrastinating/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/stop-procrastinating/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Procrastination isn&#x27;t laziness. Learn why we put things off and nine practical to-do list tricks, from tiny first steps to time limits, that help you start.</description>
+  </item>
+  <item>
+    <title>A 10-Minute Daily Planning Routine for Calmer Days</title>
+    <link>https://qunovixtech.com/blog/daily-planning-routine/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/daily-planning-routine/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Ten minutes of planning can save hours. Here&#x27;s a simple daily planning routine using your to-do list and calendar, with morning and evening versions to try.</description>
+  </item>
+  <item>
+    <title>How to Do a Weekly Review (Free Checklist)</title>
+    <link>https://qunovixtech.com/blog/weekly-review/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/weekly-review/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>A weekly review keeps your to-do list current and your week on track. Follow this simple 30-minute checklist to clear, reflect and plan ahead.</description>
+  </item>
+  <item>
+    <title>Deleted a Task by Mistake? How to Recover Tasks and Back Up Your Lists</title>
+    <link>https://qunovixtech.com/blog/recover-deleted-tasks/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/recover-deleted-tasks/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Productivity</category>
+    <description>Deleted an important task by mistake? Learn how to-do app recycle bins work, how to restore tasks and how to back up your lists so nothing is lost.</description>
+  </item>
+  <item>
+    <title>How Often Should You Weigh Yourself? Daily vs Weekly Explained</title>
+    <link>https://qunovixtech.com/blog/how-often-should-you-weigh-yourself/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-often-should-you-weigh-yourself/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Should you weigh yourself daily or weekly? We compare both, explain what research suggests and show how to weigh in without stressing over the number.</description>
+  </item>
+  <item>
+    <title>Why Does My Weight Fluctuate So Much? 8 Normal Reasons</title>
+    <link>https://qunovixtech.com/blog/why-does-my-weight-fluctuate/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/why-does-my-weight-fluctuate/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Up two kilos overnight? Daily weight changes are normal. Learn eight common reasons your weight fluctuates, from salt and water to carbs, hormones and sleep.</description>
+  </item>
+  <item>
+    <title>The Best Time to Weigh Yourself (and Why It Matters)</title>
+    <link>https://qunovixtech.com/blog/best-time-to-weigh-yourself/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/best-time-to-weigh-yourself/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>For accurate weigh-ins, timing matters. Learn the best time of day to weigh yourself, what to do before you step on the scale and common mistakes to avoid.</description>
+  </item>
+  <item>
+    <title>How to Read Your Weight Trend: Weekly Averages and Moving Averages</title>
+    <link>https://qunovixtech.com/blog/weight-trend-moving-average/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/weight-trend-moving-average/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Daily weights are noisy. Learn how weekly averages and moving averages reveal your real weight trend, with simple examples you can calculate yourself.</description>
+  </item>
+  <item>
+    <title>Weight-Loss Plateau: Why It Happens and 8 Ways to Move Forward</title>
+    <link>https://qunovixtech.com/blog/weight-loss-plateau/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/weight-loss-plateau/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Stuck at the same weight for weeks? Learn what a real weight-loss plateau is, why it happens, and eight sustainable ways to get progress moving again.</description>
+  </item>
+  <item>
+    <title>How to Take Progress Photos That Actually Show Your Progress</title>
+    <link>https://qunovixtech.com/blog/progress-photos-guide/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/progress-photos-guide/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Progress photos reveal changes the scale misses. Learn how to take consistent progress photos: poses, angles, lighting, how often, and keeping them private.</description>
+  </item>
+  <item>
+    <title>How to Track Weight-Loss Progress (Beyond the Scale)</title>
+    <link>https://qunovixtech.com/blog/how-to-track-weight-loss-progress/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-track-weight-loss-progress/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>The scale is only one measure of progress. Learn how to track weight-loss progress with trends, waist measurements, photos, fitness and non-scale victories.</description>
+  </item>
+  <item>
+    <title>How to Set a Realistic Weight-Loss Goal (With Examples)</title>
+    <link>https://qunovixtech.com/blog/realistic-weight-loss-goal/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/realistic-weight-loss-goal/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Unrealistic goals lead to giving up. Learn how to set a realistic weight-loss goal, what rate of loss is sensible, and how to break a big goal into milestones.</description>
+  </item>
+  <item>
+    <title>How to Sync Weight With Health Connect on Android</title>
+    <link>https://qunovixtech.com/blog/health-connect-weight-android/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/health-connect-weight-android/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Health Connect lets Android apps and smart scales share weight data. Learn what it is, how to set permissions and how to import your weight history.</description>
+  </item>
+  <item>
+    <title>How to Estimate Body Fat Percentage at Home (and How Accurate It Is)</title>
+    <link>https://qunovixtech.com/blog/body-fat-percentage-estimate/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/body-fat-percentage-estimate/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Weight tracking</category>
+    <description>Curious about your body fat percentage? Compare home methods, from BMI formulas and tape measurements to smart scales, and see how accurate each one is.</description>
+  </item>
+  <item>
+    <title>How to Calculate BMI: Formula and Examples (kg, lbs and Stones)</title>
+    <link>https://qunovixtech.com/blog/how-to-calculate-bmi/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-calculate-bmi/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Learn how to calculate BMI by hand using metric or imperial units, with worked examples in kilograms, pounds and stones, plus what your result means.</description>
+  </item>
+  <item>
+    <title>BMI Chart for Adults: Categories and What They Mean</title>
+    <link>https://qunovixtech.com/blog/bmi-chart-adults/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/bmi-chart-adults/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>A clear BMI chart for adults with WHO categories from underweight to obesity class III, what each range means for health and when to talk to a doctor.</description>
+  </item>
+  <item>
+    <title>BMI for Indians and Asians: Why the Healthy Range Is Lower</title>
+    <link>https://qunovixtech.com/blog/bmi-for-indians-asians/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/bmi-for-indians-asians/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Indians and other Asian populations often face higher health risks at lower BMIs. Learn the Asian BMI cut-offs, the Indian guidelines and how to use them.</description>
+  </item>
+  <item>
+    <title>Is BMI Accurate? What It Gets Right and Where It Falls Short</title>
+    <link>https://qunovixtech.com/blog/is-bmi-accurate/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/is-bmi-accurate/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>BMI is quick and useful, but it has limits. Learn when BMI is accurate, when it can mislead (muscle, age, ethnicity) and what to use alongside it.</description>
+  </item>
+  <item>
+    <title>Healthy Weight for Height Chart (cm and kg)</title>
+    <link>https://qunovixtech.com/blog/healthy-weight-for-height/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/healthy-weight-for-height/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Find your healthy weight range by height. Our chart lists WHO and Indian BMI-based weight ranges for heights from 150 to 190 cm, with how to calculate your own.</description>
+  </item>
+  <item>
+    <title>BMI vs Body Fat Percentage: What&#x27;s the Difference?</title>
+    <link>https://qunovixtech.com/blog/bmi-vs-body-fat/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/bmi-vs-body-fat/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>BMI and body fat percentage measure different things. Learn how each works, when they disagree, healthy body fat ranges and which one to track for your goals.</description>
+  </item>
+  <item>
+    <title>Waist-to-Height Ratio: The Simple Health Check to Use With BMI</title>
+    <link>https://qunovixtech.com/blog/waist-to-height-ratio/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/waist-to-height-ratio/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Keep your waist to less than half your height. Learn how to measure waist-to-height ratio, what the numbers mean and why it adds useful context to BMI.</description>
+  </item>
+  <item>
+    <title>BMI for Children and Teens: How It Works (and Why It&#x27;s Different)</title>
+    <link>https://qunovixtech.com/blog/bmi-for-children/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/bmi-for-children/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Children&#x27;s BMI works differently from adults&#x27;. Learn how BMI percentiles work for kids and teens, what the categories mean and when to see a doctor.</description>
+  </item>
+  <item>
+    <title>How to Calculate BMI in Stones and Pounds (UK Guide)</title>
+    <link>https://qunovixtech.com/blog/bmi-in-stones-and-pounds/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/bmi-in-stones-and-pounds/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Weigh yourself in stones? Learn how to calculate BMI in stones and pounds, convert to kilograms and use a quick reference chart for UK weights.</description>
+  </item>
+  <item>
+    <title>How to Lower Your BMI Safely: 10 Sustainable Steps</title>
+    <link>https://qunovixtech.com/blog/how-to-lower-bmi/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-lower-bmi/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>BMI &amp; health</category>
+    <description>Want to lower your BMI? These 10 sustainable steps cover realistic goals, food, movement, sleep and tracking, so you can bring your BMI down safely.</description>
+  </item>
+  <item>
+    <title>EMI Calculation Formula Explained (With Home, Car and Personal Loan Examples)</title>
+    <link>https://qunovixtech.com/blog/emi-calculation-formula/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/emi-calculation-formula/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>Learn how EMI is calculated in India with the standard formula, worked home, car and personal loan examples, and how interest and principal change.</description>
+  </item>
+  <item>
+    <title>SIP vs Lumpsum: Which Is Better for Mutual Fund Investing?</title>
+    <link>https://qunovixtech.com/blog/sip-vs-lumpsum/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/sip-vs-lumpsum/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>SIP or lumpsum? Compare how each mutual fund investment method works, see worked examples, and learn which suits your income, risk comfort and goals.</description>
+  </item>
+  <item>
+    <title>PPF Interest Calculation: How It Works (Rate, Rules and Maturity)</title>
+    <link>https://qunovixtech.com/blog/ppf-interest-calculation/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/ppf-interest-calculation/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>How PPF interest is calculated: the current rate, the 5th-of-the-month rule, deposit limits, maturity value and withdrawal rules, with worked examples.</description>
+  </item>
+  <item>
+    <title>FD vs RD: Which Is Better for Your Savings?</title>
+    <link>https://qunovixtech.com/blog/fd-vs-rd/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/fd-vs-rd/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>Fixed deposit or recurring deposit? Compare how FDs and RDs work, how interest is calculated, tax and TDS rules, and which suits your savings goal.</description>
+  </item>
+  <item>
+    <title>Home Loan Prepayment: Reduce EMI or Tenure? (With Example)</title>
+    <link>https://qunovixtech.com/blog/home-loan-prepayment/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/home-loan-prepayment/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>Should you reduce EMI or tenure when you prepay a home loan? See a worked example, how much interest each option saves, and when prepayment makes sense.</description>
+  </item>
+  <item>
+    <title>Old vs New Tax Regime FY 2026-27: Which Should You Choose?</title>
+    <link>https://qunovixtech.com/blog/old-vs-new-tax-regime/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/old-vs-new-tax-regime/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>Compare old vs new tax regime slabs for FY 2026-27, with worked examples at ₹10, ₹15 and ₹20 lakh, and the deductions needed for the old regime to win.</description>
+  </item>
+  <item>
+    <title>How Much Do You Need to Retire in India? A Step-by-Step Calculation</title>
+    <link>https://qunovixtech.com/blog/retirement-planning-india/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/retirement-planning-india/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>Work out your retirement corpus in India step by step: future expenses with inflation, the corpus you need, and the monthly SIP required, with a worked example.</description>
+  </item>
+  <item>
+    <title>Step-Up SIP: How Increasing Your SIP Every Year Boosts Returns</title>
+    <link>https://qunovixtech.com/blog/step-up-sip/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/step-up-sip/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>A step-up SIP increases your monthly investment each year. See how it works, a worked example against a regular SIP, and how to choose a sensible step-up rate.</description>
+  </item>
+  <item>
+    <title>Post Office Savings Schemes: Interest Rates and Which to Choose</title>
+    <link>https://qunovixtech.com/blog/post-office-savings-schemes/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/post-office-savings-schemes/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>Compare post office savings schemes including PPF, NSC, KVP, SCSS, MIS, SSY, RD and time deposits, with current interest rates, lock-ins and who each suits.</description>
+  </item>
+  <item>
+    <title>CAGR vs XIRR: How to Measure Your Investment Returns Correctly</title>
+    <link>https://qunovixtech.com/blog/cagr-vs-xirr/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/cagr-vs-xirr/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Personal finance</category>
+    <description>CAGR and XIRR both measure annual returns, but they work differently. Learn the formulas, see worked examples, and know which to use for SIPs and lumpsums.</description>
+  </item>
+  <item>
+    <title>12 Block Puzzle Tips to Beat Your High Score</title>
+    <link>https://qunovixtech.com/blog/block-puzzle-tips/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/block-puzzle-tips/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Stuck on the same score? These 12 block puzzle tips cover board space, piece planning, combos, corners and boosters to help you score higher and last longer.</description>
+  </item>
+  <item>
+    <title>How to Play Block Puzzle Games: Rules and Basics for Beginners</title>
+    <link>https://qunovixtech.com/blog/how-to-play-block-puzzle/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-play-block-puzzle/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>New to block puzzles? Learn the basic rules: placing pieces, clearing rows and columns, how scoring and combos work, and when the game ends, with beginner tips.</description>
+  </item>
+  <item>
+    <title>Block Puzzle Combo Strategy: How to Chain Clears and Score Big</title>
+    <link>https://qunovixtech.com/blog/block-puzzle-combo-strategy/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/block-puzzle-combo-strategy/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Combos are the key to huge block puzzle scores. Learn how combos work, how to set up chain clears and multi-line clears, and how to get Perfect Clears.</description>
+  </item>
+  <item>
+    <title>Block Puzzle Strategy: How to Manage Board Space Like a Pro</title>
+    <link>https://qunovixtech.com/blog/block-puzzle-board-management/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/block-puzzle-board-management/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Most block puzzle games end because of poor board space. Learn zone strategies, how to avoid dead cells, keep lanes open and recover from a crowded board.</description>
+  </item>
+  <item>
+    <title>Block Trails Journey Guide: Worlds, Stars and Level Tips</title>
+    <link>https://qunovixtech.com/blog/block-trails-journey-guide/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/block-trails-journey-guide/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>A guide to Block Trails Journey mode: the five worlds, how stars and moves work, tips for tricky levels and how to use boosters and coins wisely.</description>
+  </item>
+  <item>
+    <title>Why Puzzle Games Are So Relaxing (and How to Play Them to Unwind)</title>
+    <link>https://qunovixtech.com/blog/relaxing-puzzle-games/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/relaxing-puzzle-games/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Puzzle games can be a calm way to take a break. Learn why block and sorting puzzles feel relaxing, what makes a game soothing, and how to play mindfully.</description>
+  </item>
+  <item>
+    <title>Block Puzzles vs Falling-Block Games: What&#x27;s the Difference?</title>
+    <link>https://qunovixtech.com/blog/block-puzzle-vs-falling-blocks/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/block-puzzle-vs-falling-blocks/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Block puzzles and falling-block games look similar but play very differently. Compare rules, pace, strategy and which suits you if you want a calmer game.</description>
+  </item>
+  <item>
+    <title>Offline Puzzle Games: What to Look For When You Have No Wi-Fi</title>
+    <link>https://qunovixtech.com/blog/offline-puzzle-games/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/offline-puzzle-games/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Flights and patchy signal call for offline games. Learn what makes a good offline puzzle game, which types work best and how to check before you travel.</description>
+  </item>
+  <item>
+    <title>Are Puzzle Games Good for Your Brain? What the Research Says</title>
+    <link>https://qunovixtech.com/blog/are-puzzle-games-good-for-your-brain/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/are-puzzle-games-good-for-your-brain/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Do puzzle games make you smarter? We look at what research says about puzzles, brain training and ageing, what&#x27;s overhyped, and how to get real benefits.</description>
+  </item>
+  <item>
+    <title>Colour-Blind Friendly Puzzle Games: Features to Look For</title>
+    <link>https://qunovixtech.com/blog/colour-blind-friendly-games/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/colour-blind-friendly-games/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Block puzzle</category>
+    <description>Colour blindness affects millions of players. Learn which features make puzzle games colour-blind friendly, from shape symbols to contrast and text size.</description>
+  </item>
+  <item>
+    <title>How to Solve Arrow Puzzles: A Beginner&#x27;s Guide</title>
+    <link>https://qunovixtech.com/blog/how-to-solve-arrow-puzzles/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-solve-arrow-puzzles/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Arrow puzzles look simple until the maze fills up. Learn the rules, how to spot free arrows, work out the right order and clear every arrow from the board.</description>
+  </item>
+  <item>
+    <title>Arrow Puzzle Strategy: 8 Advanced Techniques for Hard Levels</title>
+    <link>https://qunovixtech.com/blog/arrow-puzzle-strategy/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/arrow-puzzle-strategy/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Hard arrow mazes need more than trial and error. Learn eight advanced techniques, from dependency chains and region splitting to working backwards.</description>
+  </item>
+  <item>
+    <title>When to Use Hints in Puzzle Games (Without Ruining the Fun)</title>
+    <link>https://qunovixtech.com/blog/puzzle-game-hints/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/puzzle-game-hints/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Hints can rescue a frustrating level or spoil a great one. Learn when to use hints in puzzle games, how to use them well and what to try first.</description>
+  </item>
+  <item>
+    <title>Why Arrow Puzzles Get Harder (and How to Keep Improving)</title>
+    <link>https://qunovixtech.com/blog/arrow-puzzle-difficulty/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/arrow-puzzle-difficulty/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Arrow puzzles get harder in specific ways: more arrows, longer chains and tighter packing. Learn what changes as levels progress and how to improve.</description>
+  </item>
+  <item>
+    <title>8 Types of Logic Puzzles for Adults (and What Each One Trains)</title>
+    <link>https://qunovixtech.com/blog/logic-puzzles-for-adults/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/logic-puzzles-for-adults/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>From Sudoku to arrow mazes, logic puzzles come in many forms. Explore eight popular types for adults, what skills each one uses and how to pick your favourite.</description>
+  </item>
+  <item>
+    <title>Short Breaks, Better Focus: Using Quick Puzzle Games Well</title>
+    <link>https://qunovixtech.com/blog/puzzle-games-for-short-breaks/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/puzzle-games-for-short-breaks/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Short breaks help you refocus. Learn what research says about microbreaks, why quick puzzle games suit them and how to keep a short break short.</description>
+  </item>
+  <item>
+    <title>Why No-Timer Puzzle Games Are Better for Relaxing</title>
+    <link>https://qunovixtech.com/blog/no-timer-puzzle-games/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/no-timer-puzzle-games/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Timers add stress. Learn why puzzle games without time limits feel calmer, how they change the way you think and what to look for in a pressure-free game.</description>
+  </item>
+  <item>
+    <title>What Is Spatial Reasoning? Puzzles That Put It to Work</title>
+    <link>https://qunovixtech.com/blog/spatial-reasoning-puzzles/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/spatial-reasoning-puzzles/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Spatial reasoning helps you picture shapes, directions and movement. Learn what it is, where it&#x27;s used in daily life and which puzzles give it a workout.</description>
+  </item>
+  <item>
+    <title>Puzzle Games for Older Adults: What to Look For</title>
+    <link>https://qunovixtech.com/blog/puzzle-games-for-older-adults/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/puzzle-games-for-older-adults/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Puzzle games can be a fun part of later life. Learn which features make games easy for older adults, from big text to no timers, plus tips to get started.</description>
+  </item>
+  <item>
+    <title>How to Get Better at Puzzle Games: 9 Habits of Strong Solvers</title>
+    <link>https://qunovixtech.com/blog/get-better-at-puzzle-games/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/get-better-at-puzzle-games/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Arrow puzzle</category>
+    <description>Want to solve puzzles faster and get stuck less? These nine habits of strong solvers, from pattern libraries to deliberate practice, work for any puzzle game.</description>
+  </item>
+  <item>
+    <title>50 Common Hindi Phrases With English Meanings and Pronunciation</title>
+    <link>https://qunovixtech.com/blog/common-hindi-phrases/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/common-hindi-phrases/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Learn 50 everyday Hindi phrases with English meanings and easy pronunciation, from greetings and questions to shopping, food, travel and emergencies.</description>
+  </item>
+  <item>
+    <title>Hindi Greetings: How to Say Hello, Goodbye and More (With Etiquette)</title>
+    <link>https://qunovixtech.com/blog/hindi-greetings/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/hindi-greetings/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Learn common Hindi greetings for hello, goodbye, good morning and festivals, how to respond, formal vs informal forms and simple greeting etiquette in India.</description>
+  </item>
+  <item>
+    <title>How to Translate Text With Your Camera (English and Hindi)</title>
+    <link>https://qunovixtech.com/blog/translate-with-camera/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/translate-with-camera/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Point your phone at a sign, menu or document and translate it instantly. Learn how camera translation works and tips for accurate English–Hindi results.</description>
+  </item>
+  <item>
+    <title>How to Type in Hindi on Android (Keyboard, Transliteration and Voice)</title>
+    <link>https://qunovixtech.com/blog/how-to-type-hindi-on-android/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-type-hindi-on-android/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Learn three easy ways to type in Hindi on Android: a Devanagari keyboard, typing Hindi with English letters (transliteration) and voice typing, step by step.</description>
+  </item>
+  <item>
+    <title>Voice Translation Tips: How to Get Accurate English–Hindi Results</title>
+    <link>https://qunovixtech.com/blog/voice-translation-tips/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/voice-translation-tips/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Voice translation is fast, but accuracy depends on how you speak. Learn practical tips for clearer voice translation and how to use conversation mode well.</description>
+  </item>
+  <item>
+    <title>Hindi Numbers 1 to 100: How to Count in Hindi (With Pronunciation)</title>
+    <link>https://qunovixtech.com/blog/hindi-numbers/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/hindi-numbers/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Learn Hindi numbers with Devanagari digits, words and pronunciation: 1 to 30, the tens, and big numbers like hundred, thousand, lakh and crore.</description>
+  </item>
+  <item>
+    <title>Hindi Grammar Basics for Beginners: 7 Rules That Unlock the Language</title>
+    <link>https://qunovixtech.com/blog/hindi-grammar-basics/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/hindi-grammar-basics/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Learn seven Hindi grammar basics for beginners: word order, gender, aap/tum/tu, postpositions, the verb &quot;to be&quot;, questions and negatives, with examples.</description>
+  </item>
+  <item>
+    <title>Common English–Hindi Translation Mistakes (and How to Avoid Them)</title>
+    <link>https://qunovixtech.com/blog/translation-mistakes/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/translation-mistakes/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Literal translation can go badly wrong. Learn the most common English–Hindi translation mistakes, from idioms and formality to gender and double meanings.</description>
+  </item>
+  <item>
+    <title>Hindi Travel Phrases: 40 Phrases for Getting Around India</title>
+    <link>https://qunovixtech.com/blog/hindi-travel-phrases/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/hindi-travel-phrases/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Travelling in India? Learn 40 practical Hindi travel phrases for taxis, trains, hotels, food, shopping and emergencies, with pronunciation and etiquette tips.</description>
+  </item>
+  <item>
+    <title>How to Learn Hindi as a Beginner: A Practical 30-Day Plan</title>
+    <link>https://qunovixtech.com/blog/learn-hindi-for-beginners/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/learn-hindi-for-beginners/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Hindi &amp; translation</category>
+    <description>Want to learn Hindi? Follow this practical 30-day beginner plan covering pronunciation, essential phrases, Devanagari, grammar basics and daily practice habits.</description>
+  </item>
+  <item>
+    <title>How to Teach the Alphabet to Toddlers: 12 Fun, Simple Ideas</title>
+    <link>https://qunovixtech.com/blog/teach-alphabet-to-toddlers/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/teach-alphabet-to-toddlers/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Teaching the ABCs doesn&#x27;t need flashcard drills. Try 12 playful ways to teach the alphabet to toddlers and preschoolers, plus what to expect at each age.</description>
+  </item>
+  <item>
+    <title>Phonics for Kids: A Simple Guide for Parents</title>
+    <link>https://qunovixtech.com/blog/phonics-for-kids/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/phonics-for-kids/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Phonics helps children read by linking letters to sounds. Learn how phonics works, which sounds to teach first, blending tips and easy activities at home.</description>
+  </item>
+  <item>
+    <title>Screen Time for Kids: Guidelines by Age and How to Make It Count</title>
+    <link>https://qunovixtech.com/blog/screen-time-for-kids/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/screen-time-for-kids/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>How much screen time is okay for young children? See WHO and paediatric guidelines by age, how to choose quality content, and tips for healthy screen habits.</description>
+  </item>
+  <item>
+    <title>First English Words for Kids: 100 Words by Topic (With Teaching Tips)</title>
+    <link>https://qunovixtech.com/blog/first-english-words-for-kids/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/first-english-words-for-kids/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>100 first English words for young children, grouped by topic such as family, food, animals, body and colours, with tips for teaching them through play.</description>
+  </item>
+  <item>
+    <title>How to Teach Colours and Shapes to Toddlers (15 Easy Activities)</title>
+    <link>https://qunovixtech.com/blog/teach-colours-and-shapes/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/teach-colours-and-shapes/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Teach colours and shapes through play with 15 easy activities using everyday objects, plus the order to introduce them and what&#x27;s typical at each age.</description>
+  </item>
+  <item>
+    <title>How to Teach Numbers and Counting to Preschoolers</title>
+    <link>https://qunovixtech.com/blog/teach-numbers-and-counting/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/teach-numbers-and-counting/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Help your child learn numbers and counting through play. Understand the stages from rote counting to number sense, with easy activities for ages 2 to 5.</description>
+  </item>
+  <item>
+    <title>Raising Bilingual Kids: Teaching English Alongside Your Home Language</title>
+    <link>https://qunovixtech.com/blog/english-for-bilingual-kids/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/english-for-bilingual-kids/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Many children grow up with two or more languages. Learn bilingual approaches, myths about language delay and tips for teaching English alongside your own.</description>
+  </item>
+  <item>
+    <title>15 English Learning Games for Kids at Home (No Prep Needed)</title>
+    <link>https://qunovixtech.com/blog/english-learning-games-at-home/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/english-learning-games-at-home/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Fun, no-prep English learning games for young kids at home: vocabulary, listening, phonics and speaking games you can play anywhere with everyday objects.</description>
+  </item>
+  <item>
+    <title>8 Benefits of Colouring for Kids (and How to Make the Most of It)</title>
+    <link>https://qunovixtech.com/blog/colouring-benefits-for-kids/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/colouring-benefits-for-kids/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Colouring is more than a quiet activity. Discover eight benefits of colouring for children, from fine motor skills and focus to language and creativity.</description>
+  </item>
+  <item>
+    <title>How to Choose a Good Learning App for Your Child: A Parent&#x27;s Checklist</title>
+    <link>https://qunovixtech.com/blog/choosing-learning-apps-for-kids/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/choosing-learning-apps-for-kids/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Kids learning</category>
+    <description>Not all kids&#x27; apps are equal. Use this parent&#x27;s checklist to choose a good learning app: educational value, age fit, safety, parental controls, privacy and ads.</description>
+  </item>
+  <item>
+    <title>How to Build a Habit That Sticks: A Science-Based Guide</title>
+    <link>https://qunovixtech.com/blog/how-to-build-a-habit/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-build-a-habit/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Learn how habits form and how to build one that lasts: cues, tiny starts, rewards, tracking and recovering from missed days, with a simple step-by-step plan.</description>
+  </item>
+  <item>
+    <title>How Long Does It Take to Form a Habit? What the Research Says</title>
+    <link>https://qunovixtech.com/blog/how-long-does-it-take-to-form-a-habit/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-long-does-it-take-to-form-a-habit/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Is it really 21 days? We look at what research says about how long it takes to form a habit, why it varies so much and how to speed up the process.</description>
+  </item>
+  <item>
+    <title>60 Habit Tracker Ideas for Health, Mind, Money and Productivity</title>
+    <link>https://qunovixtech.com/blog/habit-tracker-ideas/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/habit-tracker-ideas/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Not sure what to track? 60 habit tracker ideas across health, fitness, mind, productivity, money and relationships, plus tips for choosing the right ones.</description>
+  </item>
+  <item>
+    <title>Habit Stacking: How to Attach New Habits to Old Ones (With Examples)</title>
+    <link>https://qunovixtech.com/blog/habit-stacking/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/habit-stacking/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Habit stacking links a new habit to something you already do every day. Learn the formula, see 30 examples and use it to build routines that run on autopilot.</description>
+  </item>
+  <item>
+    <title>The Pomodoro Technique: How to Use It (and Make It Work for You)</title>
+    <link>https://qunovixtech.com/blog/pomodoro-technique/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/pomodoro-technique/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>The Pomodoro Technique uses 25-minute focus sessions and short breaks. Learn how it works, how to adapt the timings and how to track your sessions.</description>
+  </item>
+  <item>
+    <title>How Your Habits Affect Your Mood (and How to Find the Links)</title>
+    <link>https://qunovixtech.com/blog/mood-and-habits/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/mood-and-habits/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Sleep, movement, sunlight and screens can all shape how you feel. Learn which habits are linked with mood and how to track both to find your personal patterns.</description>
+  </item>
+  <item>
+    <title>Missed a Day? How to Recover a Broken Habit Streak</title>
+    <link>https://qunovixtech.com/blog/missed-a-day-habit-streak/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/missed-a-day-habit-streak/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Breaking a habit streak feels bad, but it doesn&#x27;t erase your progress. Learn why one miss matters little, the never-miss-twice rule and how to restart.</description>
+  </item>
+  <item>
+    <title>The 50/30/20 Budget Rule: A Simple Way to Manage Money</title>
+    <link>https://qunovixtech.com/blog/50-30-20-budget-rule/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/50-30-20-budget-rule/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>The 50/30/20 rule splits take-home pay into needs, wants and savings. Learn how it works, see worked examples in rupees and how to adjust it for your life.</description>
+  </item>
+  <item>
+    <title>25 Morning Routine Ideas for a Calmer, More Focused Day</title>
+    <link>https://qunovixtech.com/blog/morning-routine-ideas/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/morning-routine-ideas/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Build a morning routine that fits your life. Choose from 25 ideas for body, mind and planning, with sample 10, 20 and 45-minute routines to try.</description>
+  </item>
+  <item>
+    <title>How to Track Your Expenses Daily (in Under 2 Minutes)</title>
+    <link>https://qunovixtech.com/blog/track-expenses-daily/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/track-expenses-daily/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Habits</category>
+    <description>Daily expense tracking shows where your money really goes. Learn a two-minute routine, which categories to use, and how to turn tracking into a lasting habit.</description>
+  </item>
+  <item>
+    <title>How to Set Up a Simple Photography Booking System</title>
+    <link>https://qunovixtech.com/blog/photography-booking-system/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photography-booking-system/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Stop juggling bookings across WhatsApp, notebooks and memory. Set up a simple photography booking system for enquiries, shoots, clients and payments.</description>
+  </item>
+  <item>
+    <title>How Photographers Can Avoid Double Booking (7 Practical Habits)</title>
+    <link>https://qunovixtech.com/blog/avoid-double-booking-photographer/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/avoid-double-booking-photographer/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Double booking damages trust and income. Seven practical habits help photographers avoid clashes, from one calendar and tentative holds to overlap alerts.</description>
+  </item>
+  <item>
+    <title>Photography Advance Payments: How Much to Ask and How to Track It</title>
+    <link>https://qunovixtech.com/blog/photography-advance-payment/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photography-advance-payment/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Advances protect your time and income. Learn how photographers set advance amounts, payment schedules and cancellation terms, and track every payment.</description>
+  </item>
+  <item>
+    <title>12 WhatsApp Message Templates for Photographers (Copy and Use)</title>
+    <link>https://qunovixtech.com/blog/photographer-whatsapp-templates/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photographer-whatsapp-templates/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>12 ready-to-use WhatsApp message templates for photographers: enquiry replies, booking confirmations, payment reminders, shoot details and delivery.</description>
+  </item>
+  <item>
+    <title>Photography Client Management: Keep Every Client Detail in One Place</title>
+    <link>https://qunovixtech.com/blog/photography-client-management/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photography-client-management/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Good client management means faster replies and more repeat bookings. Learn what to record for each client and simple ways to stay organised.</description>
+  </item>
+  <item>
+    <title>Wedding Season Planning for Photographers: A Practical Guide</title>
+    <link>https://qunovixtech.com/blog/wedding-season-planning-photographers/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/wedding-season-planning-photographers/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Busy wedding seasons need planning. Learn how photographers can manage peak dates, multi-day events, teams, payments and rest during wedding season.</description>
+  </item>
+  <item>
+    <title>How Photographers Can Track Income and Outstanding Payments</title>
+    <link>https://qunovixtech.com/blog/photography-income-tracking/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photography-income-tracking/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Know what you&#x27;ve earned and what you&#x27;re owed. A simple system for photographers to track bookings, payments received, pending balances and revenue.</description>
+  </item>
+  <item>
+    <title>What to Include in a Photography Booking Confirmation</title>
+    <link>https://qunovixtech.com/blog/photography-booking-confirmation/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photography-booking-confirmation/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>A clear booking confirmation prevents disputes. Here&#x27;s what photographers should include, from event details and package to payments and cancellation terms.</description>
+  </item>
+  <item>
+    <title>The Pre-Shoot Checklist Every Photographer Should Use</title>
+    <link>https://qunovixtech.com/blog/photographer-shoot-checklist/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photographer-shoot-checklist/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Forget nothing on shoot day. A practical pre-shoot checklist for photographers covering client details, gear, backups, schedule and travel.</description>
+  </item>
+  <item>
+    <title>How to Turn More Photography Enquiries Into Bookings</title>
+    <link>https://qunovixtech.com/blog/photography-enquiry-to-booking/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/photography-enquiry-to-booking/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Photography business</category>
+    <description>Many enquiries never become bookings. Learn how photographers can reply faster, qualify leads, follow up well and convert more enquiries into shoots.</description>
+  </item>
+  <item>
+    <title>How to Play Water Sort Puzzle: Rules and Beginner Tips</title>
+    <link>https://qunovixtech.com/blog/how-to-play-water-sort-puzzle/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/how-to-play-water-sort-puzzle/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>New to water sort puzzles? Learn the rules of pouring and sorting colours, how levels are won, what tools like undo and extra bottles do, and beginner tips.</description>
+  </item>
+  <item>
+    <title>12 Water Sort Puzzle Tips to Solve Levels Faster</title>
+    <link>https://qunovixtech.com/blog/water-sort-puzzle-tips/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/water-sort-puzzle-tips/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Solve water sort levels in fewer moves with these 12 tips: protecting empty bottles, planning pours, freeing buried colours and using undo and hints wisely.</description>
+  </item>
+  <item>
+    <title>Water Sort Strategy for Hard Levels: Think Like a Solver</title>
+    <link>https://qunovixtech.com/blog/water-sort-hard-levels/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/water-sort-hard-levels/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Hard water sort levels need more than quick pours. Learn advanced strategies: working backwards, parking colours, counting layers and recovering from dead ends.</description>
+  </item>
+  <item>
+    <title>Water Sort Special Bottles Explained: Mystery Colours, Locks and More</title>
+    <link>https://qunovixtech.com/blog/water-sort-special-bottles/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/water-sort-special-bottles/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Mystery colours, frosted bottles, locks, keys and different bottle sizes add twists to water sort puzzles. Learn how special bottles change your strategy.</description>
+  </item>
+  <item>
+    <title>Limited-Move Puzzles: How to Plan When Every Pour Counts</title>
+    <link>https://qunovixtech.com/blog/water-sort-limited-moves/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/water-sort-limited-moves/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Move limits turn water sort into a planning puzzle. Learn how to count moves, avoid wasted pours and use a simple routine to finish limited-move levels.</description>
+  </item>
+  <item>
+    <title>Why Are Sorting Games So Satisfying? The Psychology Explained</title>
+    <link>https://qunovixtech.com/blog/why-sorting-games-are-satisfying/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/why-sorting-games-are-satisfying/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Why does sorting colours feel so good? Explore the psychology behind satisfying sorting games: order, completion, visual feedback and the calm of a clear goal.</description>
+  </item>
+  <item>
+    <title>Ball Sort vs Water Sort Puzzles: What&#x27;s the Difference?</title>
+    <link>https://qunovixtech.com/blog/ball-sort-vs-water-sort/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/ball-sort-vs-water-sort/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Ball sort and water sort puzzles look alike but play differently. Compare the rules, how moves work, strategy differences and which one suits you.</description>
+  </item>
+  <item>
+    <title>Daily Puzzles and Streaks: How to Build a Calm Daily Puzzle Habit</title>
+    <link>https://qunovixtech.com/blog/daily-puzzle-streaks/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/daily-puzzle-streaks/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Daily puzzles and streaks turn a game into a small ritual. Learn why daily puzzles appeal, how to keep a streak healthy and fit puzzles into your day.</description>
+  </item>
+  <item>
+    <title>How to Get Three Stars in Water Sort Puzzles</title>
+    <link>https://qunovixtech.com/blog/water-sort-three-stars/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/water-sort-three-stars/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Want three stars on every water sort level? Learn how stars relate to moves, how to find shorter solutions and how replays improve your best moves.</description>
+  </item>
+  <item>
+    <title>Undo, Hints, Restart or Extra Bottle? Using Water Sort Tools Wisely</title>
+    <link>https://qunovixtech.com/blog/water-sort-hints-undo/</link>
+    <guid isPermaLink="true">https://qunovixtech.com/blog/water-sort-hints-undo/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
+    <category>Water sort puzzle</category>
+    <description>Water sort games give you undo, hints, restart and extra bottles. Learn what each tool is best for, when to use it and how to rely on them less over time.</description>
+  </item>
+</channel>
+</rss>

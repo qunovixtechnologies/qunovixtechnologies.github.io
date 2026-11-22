@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAGR vs XIRR: Differences and When to Use Each | Qunovix</title>
+<meta name="description" content="CAGR and XIRR both measure annual returns, but they work differently. Learn the formulas, see worked examples, and know which to use for SIPs and lumpsums.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#F3EEE4">
+<link rel="canonical" href="https://qunovixtech.com/blog/cagr-vs-xirr/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Qunovix Blog" href="https://qunovixtech.com/blog/feed.xml">
+<meta property="og:site_name" content="Qunovix Technologies">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CAGR vs XIRR: Differences and When to Use Each | Qunovix">
+<meta property="og:description" content="CAGR and XIRR both measure annual returns, but they work differently. Learn the formulas, see worked examples, and know which to use for SIPs and lumpsums.">
+<meta property="og:url" content="https://qunovixtech.com/blog/cagr-vs-xirr/">
+<meta property="og:image" content="https://qunovixtech.com/assets/blog/cagr-vs-xirr.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CAGR vs XIRR: Differences and When to Use Each | Qunovix">
+<meta name="twitter:description" content="CAGR and XIRR both measure annual returns, but they work differently. Learn the formulas, see worked examples, and know which to use for SIPs and lumpsums.">
+<meta name="twitter:image" content="https://qunovixtech.com/assets/blog/cagr-vs-xirr.webp">
+<meta property="article:published_time" content="2026-11-23T09:00:00+05:30">
+<meta property="article:modified_time" content="2026-11-23T09:00:00+05:30">
+<meta property="article:section" content="Personal finance">
+<meta property="article:tag" content="Returns">
+<meta property="article:tag" content="Mutual funds">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "CAGR vs XIRR: How to Measure Your Investment Returns Correctly",
+ "description": "CAGR and XIRR both measure annual returns, but they work differently. Learn the formulas, see worked examples, and know which to use for SIPs and lumpsums.",
+ "image": {
+  "@type": "ImageObject",
+  "url": "https://qunovixtech.com/assets/blog/cagr-vs-xirr.webp",
+  "width": 1200,
+  "height": 630
+ },
+ "datePublished": "2026-11-23T09:00:00+05:30",
+ "dateModified": "2026-11-23T09:00:00+05:30",
+ "author": {
+  "@type": "Organization",
+  "name": "Qunovix Technologies",
+  "url": "https://qunovixtech.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Qunovix Technologies",
+  "url": "https://qunovixtech.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://qunovixtech.com/favicon.png"
+  }
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://qunovixtech.com/blog/cagr-vs-xirr/"
+ },
+ "keywords": "cagr vs xirr, Returns, Mutual funds",
+ "articleSection": "Personal finance",
+ "wordCount": 649,
+ "inLanguage": "en",
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "Finance Calculator: EMI & SIP",
+  "operatingSystem": "Android",
+  "url": "https://qunovixtech.com/apps/financial-calculator-india/",
+  "sameAs": "https://play.google.com/store/apps/details?id=com.qunovixtechnologies.fincalcindia"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://qunovixtech.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Blog",
+   "item": "https://qunovixtech.com/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Personal finance",
+   "item": "https://qunovixtech.com/blog/topic/financial-calculator-india/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "name": "CAGR vs XIRR: How to Measure Your Investment Returns Correctly",
+   "item": "https://qunovixtech.com/blog/cagr-vs-xirr/"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is the difference between CAGR and XIRR?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "CAGR measures the annual growth rate of a single investment. XIRR measures the annualised return of multiple investments made at different times."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is XIRR better than CAGR?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Neither is better. They suit different situations. Use XIRR for SIPs and CAGR for lumpsums."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a good XIRR for SIP?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It depends on the fund type and market period. Compare your XIRR with the fund's benchmark and similar funds over the same period."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I calculate XIRR in Excel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "List cash flows (negative for investments, positive for current value) with dates, then use =XIRR(values, dates)."
+   }
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/blog.css">
+</head>
+<body class="blog" style="--app:#D3E2F5;--app-deep:#1F5FC4">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Qunovix Technologies home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#17140F"/><circle cx="15" cy="15" r="7.2" fill="none" stroke="#F3EEE4" stroke-width="2.6"/><path d="M18.6 18.6 24 24" stroke="#FF4F1F" stroke-width="3" stroke-linecap="round"/></svg>Qunovix</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/#apps">Apps</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/blog/#topics">Topics</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-ink btn-sm nav-cta" href="https://play.google.com/store/apps/dev?id=5468107790361250261" target="_blank" rel="noopener">All apps on Google Play <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<article class="b-post">
+  <header class="b-head wrap">
+    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/topic/financial-calculator-india/">Personal finance</a></nav>
+    <a class="b-chip" href="/blog/topic/financial-calculator-india/"><i></i>Personal finance</a>
+    <h1>CAGR vs XIRR: How to Measure Your Investment Returns Correctly</h1>
+    <p class="b-dek">CAGR and XIRR both measure annual returns, but they work differently. Learn the formulas, see worked examples, and know which to use for SIPs and lumpsums.</p>
+    <div class="b-byline mono"><span>By Qunovix Team</span><span>Published <time datetime="2026-11-23">Nov 23, 2026</time></span><span>3 min read</span></div>
+    <figure class="b-hero"><img src="/assets/blog/cagr-vs-xirr.webp" alt="CAGR vs XIRR: How to Measure Your Investment Returns Correctly" width="1200" height="630" fetchpriority="high"></figure>
+  </header>
+  <div class="b-layout wrap">
+    <aside class="b-side">
+      <nav class="b-toc" aria-label="On this page"><span class="mono">On this page</span><ol><li><a href="#absolute-return">Absolute return</a></li><li><a href="#cagr-for-a-single-investment">CAGR: for a single investment</a></li><li><a href="#xirr-for-multiple-cash-flows">XIRR: for multiple cash flows</a></li><li><a href="#why-sips-need-xirr">Why SIPs need XIRR</a></li><li><a href="#cagr-vs-xirr-compared">CAGR vs XIRR compared</a></li><li><a href="#which-to-use-when">Which to use when</a></li><li><a href="#a-common-mistake">A common mistake</a></li><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+      <a class="b-side-app" href="/apps/financial-calculator-india/"><img src="/assets/apps/fincalc-icon.webp" alt="" width="48" height="48" loading="lazy"><span><b>FinCalc India</b><small>Free on Google Play</small></span></a>
+    </aside>
+    <div class="b-body">
+      <div class="b-learn"><span class="mono">What you'll learn</span><ul><li>What absolute return, CAGR and XIRR each tell you</li><li>Worked examples with formulas</li><li>Why SIP returns should be measured with XIRR</li></ul></div>
+      <div class="prose"><p>"My fund gave 80% returns" sounds impressive, until you learn it took eight years. To compare investments fairly, you need annualised returns. CAGR and XIRR are the two most common measures, and choosing the right one matters.</p>
+<blockquote>
+<p>This guide is for general information only and isn't investment advice.</p>
+</blockquote>
+<h2 id="absolute-return">Absolute return</h2>
+<p>The simplest measure:</p>
+<blockquote>
+<p><strong>Absolute return = (Current value − Invested) ÷ Invested × 100</strong></p>
+</blockquote>
+<p>₹1,00,000 growing to ₹2,00,000 is a 100% absolute return. It doesn't tell you how long it took, which makes comparisons difficult.</p>
+<h2 id="cagr-for-a-single-investment">CAGR: for a single investment</h2>
+<p>CAGR (Compound Annual Growth Rate) is the steady yearly rate that would take your investment from its starting value to its ending value.</p>
+<blockquote>
+<p><strong>CAGR = (Ending value ÷ Beginning value)^(1 ÷ years) − 1</strong></p>
+</blockquote>
+<h3 id="example">Example</h3>
+<p>₹1,00,000 grows to ₹2,00,000 in 6 years:
+(2)^(1/6) − 1 ≈ <strong>12.25% a year</strong></p>
+<p>CAGR works well for <strong>lumpsum</strong> investments with one entry and one exit.</p>
+<h2 id="xirr-for-multiple-cash-flows">XIRR: for multiple cash flows</h2>
+<p>XIRR (Extended Internal Rate of Return) calculates an annualised return when money goes in or out at different times, like monthly SIPs, extra top-ups or partial withdrawals. Each cash flow is weighted by how long it was invested.</p>
+<p>There's no simple formula you can do by hand. It's calculated by trial and error, usually with a spreadsheet or app.</p>
+<h3 id="how-to-calculate-xirr-in-a-spreadsheet">How to calculate XIRR in a spreadsheet</h3>
+<ol>
+<li><strong>List every cash flow with its date.</strong> Investments as negative numbers, for example −10,000.</li>
+<li><strong>Add the current value as the final entry.</strong> As a positive number, with today's date.</li>
+<li><strong>Use the XIRR function.</strong> In Excel or Google Sheets: =XIRR(values, dates).</li>
+<li><strong>Format as a percentage.</strong> The result is your annualised return.</li>
+</ol>
+<aside class="b-app" style="--app:#D3E2F5;--app-deep:#1F5FC4"><img src="/assets/apps/fincalc-icon.webp" alt="FinCalc India app icon" width="72" height="72" loading="lazy"><div><span class="mono">From the makers of this guide</span><b>Finance Calculator: EMI &amp; SIP</b><p>40+ Indian finance calculators: EMI, SIP, FD, RD, PPF, income tax, retirement and more.</p><div class="b-app-cta"><a class="play-btn" href="https://play.google.com/store/apps/details?id=com.qunovixtechnologies.fincalcindia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Z" fill="#00D7FE"/><path d="m16.8 8.6-3.4 3.4-9.8-9.8c.3-.2.8-.2 1.2 0l12 6.4Z" fill="#00F076"/><path d="m16.8 15.4-12 6.4c-.4.2-.9.2-1.2 0l9.8-9.8 3.4 3.4Z" fill="#FF3A44"/><path d="m20.4 13.3-3.6 2.1-3.4-3.4 3.4-3.4 3.6 2.1c.9.6.9 2 0 2.6Z" fill="#FFD500"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><a class="text-link" href="/apps/financial-calculator-india/">About FinCalc India</a></div></div></aside>
+<h2 id="why-sips-need-xirr">Why SIPs need XIRR</h2>
+<p>In a SIP, your first instalment might be invested for ten years but your last for only one month. Using CAGR on the total invested amount would treat all the money as invested from day one and <strong>understate</strong> your return. XIRR accounts for each instalment's timing.</p>
+<h2 id="cagr-vs-xirr-compared">CAGR vs XIRR compared</h2>
+<div class="b-table"><table>
+<thead>
+<tr>
+<th></th>
+<th>CAGR</th>
+<th>XIRR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use for</td>
+<td>One investment, one start and end</td>
+<td>Multiple investments or withdrawals</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>Lumpsum in a fund</td>
+<td>SIP, top-ups, SWP</td>
+</tr>
+<tr>
+<td>Calculation</td>
+<td>Simple formula</td>
+<td>Spreadsheet or app</td>
+</tr>
+<tr>
+<td>Handles irregular dates</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="which-to-use-when">Which to use when</h2>
+<ul>
+<li><strong>Comparing fund performance over 5 years:</strong> fund factsheets show CAGR for lumpsum returns.</li>
+<li><strong>Checking your own SIP portfolio:</strong> use XIRR.</li>
+<li><strong>Comparing an FD with a mutual fund lumpsum:</strong> use CAGR for both (FD returns are already annualised).</li>
+<li><strong><a href="/blog/step-up-sip/">Step-up SIPs</a> or irregular investing:</strong> use XIRR.</li>
+</ul>
+<h2 id="a-common-mistake">A common mistake</h2>
+<p>Comparing a SIP's absolute return with a lumpsum's CAGR leads to wrong conclusions. Always compare annualised returns using the method that matches how money was invested. See <a href="/blog/sip-vs-lumpsum/">SIP vs lumpsum</a> for more.</p>
+<figure class="b-shot"><img src="/assets/apps/financial-calculator-india/shot-2.webp" alt="FinCalc India loan and investment charts" loading="lazy" width="380" height="676"><figcaption>Charts help you see how returns build up over time.</figcaption></figure>
+
+<p><a href="/apps/financial-calculator-india/">FinCalc India</a> includes CAGR and other investment calculators, with clear reports and charts.</p></div>
+      <section class="b-take" aria-labelledby="key-takeaways"><h2 id="key-takeaways">Key takeaways</h2><ul>
+<li>Absolute return ignores time, so use annualised measures for comparisons.</li>
+<li>CAGR suits single lumpsum investments.</li>
+<li>XIRR suits SIPs and any investment with multiple cash flows.</li>
+<li>Compare like with like: XIRR with XIRR, CAGR with CAGR.</li>
+</ul></section>
+      <section class="b-faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2><div class="faq"><details><summary>What is the difference between CAGR and XIRR?</summary><div><p>CAGR measures the annual growth rate of a single investment. XIRR measures the annualised return of multiple investments made at different times.</p></div></details><details><summary>Is XIRR better than CAGR?</summary><div><p>Neither is better. They suit different situations. Use XIRR for SIPs and CAGR for lumpsums.</p></div></details><details><summary>What is a good XIRR for SIP?</summary><div><p>It depends on the fund type and market period. Compare your XIRR with the fund's benchmark and similar funds over the same period.</p></div></details><details><summary>How do I calculate XIRR in Excel?</summary><div><p>List cash flows (negative for investments, positive for current value) with dates, then use =XIRR(values, dates).</p></div></details></div></section>
+      <div class="b-author"><img src="/favicon.png" alt="" width="56" height="56" loading="lazy"><div><b>Written by the Qunovix team</b><p>We're an independent app studio in Pune, India. We build Finance Calculator: EMI &amp; SIP and write these guides from what we learn making it and from the questions our users send us. Spotted an error? Email <a href="mailto:qunovixtechnologies@gmail.com?subject=CAGR vs XIRR: How to Measure Your Investment Returns Correctly">qunovixtechnologies@gmail.com</a>.</p></div></div>
+    </div>
+  </div>
+</article>
+<section class="sec b-related">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num">Keep reading</div><h2>Related <em>guides.</em></h2></div>
+    <div class="b-grid"><a class="b-card" href="/blog/emi-calculation-formula/" style="--app:#D3E2F5;--app-deep:#1F5FC4"><img src="/assets/blog/emi-calculation-formula.webp" alt="" width="1200" height="630" loading="lazy"><div class="b-card-body"><span class="b-chip"><i></i>Personal finance</span><h3>EMI Calculation Formula Explained (With Home, Car and Personal Loan Examples)</h3><p>Learn how EMI is calculated in India with the standard formula, worked home, car and personal loan examples, and how interest and principal change.</p><span class="b-meta mono">Nov 23, 2026 · 4 min read</span></div></a><a class="b-card" href="/blog/sip-vs-lumpsum/" style="--app:#D3E2F5;--app-deep:#1F5FC4"><img src="/assets/blog/sip-vs-lumpsum.webp" alt="" width="1200" height="630" loading="lazy"><div class="b-card-body"><span class="b-chip"><i></i>Personal finance</span><h3>SIP vs Lumpsum: Which Is Better for Mutual Fund Investing?</h3><p>SIP or lumpsum? Compare how each mutual fund investment method works, see worked examples, and learn which suits your income, risk comfort and goals.</p><span class="b-meta mono">Nov 23, 2026 · 4 min read</span></div></a><a class="b-card" href="/blog/ppf-interest-calculation/" style="--app:#D3E2F5;--app-deep:#1F5FC4"><img src="/assets/blog/ppf-interest-calculation.webp" alt="" width="1200" height="630" loading="lazy"><div class="b-card-body"><span class="b-chip"><i></i>Personal finance</span><h3>PPF Interest Calculation: How It Works (Rate, Rules and Maturity)</h3><p>How PPF interest is calculated: the current rate, the 5th-of-the-month rule, deposit limits, maturity value and withdrawal rules, with worked examples.</p><span class="b-meta mono">Nov 23, 2026 · 4 min read</span></div></a><a class="b-card" href="/blog/track-expenses-daily/" style="--app:#E7E0F7;--app-deep:#7C5CC4"><img src="/assets/blog/track-expenses-daily.webp" alt="" width="1200" height="630" loading="lazy"><div class="b-card-body"><span class="b-chip"><i></i>Habits</span><h3>How to Track Your Expenses Daily (in Under 2 Minutes)</h3><p>Daily expense tracking shows where your money really goes. Learn a two-minute routine, which categories to use, and how to turn tracking into a lasting habit.</p><span class="b-meta mono">Nov 23, 2026 · 3 min read</span></div></a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#17140F"/><circle cx="15" cy="15" r="7.2" fill="none" stroke="#F3EEE4" stroke-width="2.6"/><path d="M18.6 18.6 24 24" stroke="#FF4F1F" stroke-width="3" stroke-linecap="round"/></svg>Qunovix Technologies</a>
+        <p class="foot-about">An independent studio in Pune, India, making useful Android apps for everyday life.</p>
+      </div>
+      <div><h5>Apps</h5><ul><li><a href="/apps/my-diary/">My Diary</a></li><li><a href="/apps/to-do-list/">To Do List</a></li><li><a href="/apps/weighttrack/">WeightTrack</a></li><li><a href="/apps/bmi-calculator/">BMI Calculator</a></li><li><a href="/apps/financial-calculator-india/">FinCalc India</a></li><li><a href="/apps/block-trails/">Block Trails</a></li><li><a href="/apps/amaze-blast/">Amaze Blast</a></li><li><a href="/apps/english-to-hindi-translator/">English To Hindi</a></li><li><a href="/apps/kids-english/">KidsEnglish</a></li><li><a href="/apps/habitmotive/">HabitMotive</a></li><li><a href="/apps/lensdesk/">LensDesk</a></li><li><a href="/apps/color-flow/">Color Flow</a></li></ul></div>
+      <div><h5>Blog topics</h5><ul><li><a href="/blog/topic/my-diary/">Journaling</a></li><li><a href="/blog/topic/to-do-list/">Productivity</a></li><li><a href="/blog/topic/weighttrack/">Weight tracking</a></li><li><a href="/blog/topic/bmi-calculator/">BMI &amp; health</a></li><li><a href="/blog/topic/financial-calculator-india/">Personal finance</a></li><li><a href="/blog/topic/block-trails/">Block puzzle</a></li><li><a href="/blog/topic/amaze-blast/">Arrow puzzle</a></li><li><a href="/blog/topic/english-to-hindi-translator/">Hindi &amp; translation</a></li><li><a href="/blog/topic/kids-english/">Kids learning</a></li><li><a href="/blog/topic/habitmotive/">Habits</a></li><li><a href="/blog/topic/lensdesk/">Photography business</a></li><li><a href="/blog/topic/color-flow/">Water sort puzzle</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="/blog/">Blog</a></li><li><a href="/blog/feed.xml">RSS feed</a></li><li><a href="/#promise">Our promise</a></li><li><a href="mailto:qunovixtechnologies@gmail.com">Contact</a></li></ul></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">Qunovix</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> Qunovix Technologies. Made in Pune, India.</span>
+      <span>Android and Google Play are trademarks of Google LLC.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>
