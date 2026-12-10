@@ -16,6 +16,8 @@
     <image:image><image:loc>https://qunovixtech.com/assets/apps/amazeblast-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://qunovixtech.com/assets/apps/translator-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://qunovixtech.com/assets/apps/kidsenglish-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tilemarveller-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://qunovixtech.com/assets/apps/habitmotive-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://qunovixtech.com/assets/apps/lensdesk-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://qunovixtech.com/assets/apps/colorflow-icon.webp</image:loc></image:image>
@@ -307,6 +309,57 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://qunovixtech.com/apps/arcnotch/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-5.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-6.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-7.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/arcnotch/shot-8.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/apps/tile-marveller/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tilemarveller-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tile-marveller/shot-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tile-marveller/shot-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tile-marveller/shot-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tile-marveller/shot-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://qunovixtech.com/assets/apps/tile-marveller/shot-5.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/privacy_policy_arcnotch.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/terms_and_conditions_arcnotch.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/privacy_policy_tilemarveller.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/terms_and_conditions_tilemarveller.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
   <!-- blog:start -->
   <url>
     <loc>https://qunovixtech.com/blog/</loc>
@@ -382,6 +435,18 @@
   </url>
   <url>
     <loc>https://qunovixtech.com/blog/topic/color-flow/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/topic/arcnotch/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/topic/tile-marveller/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1225,6 +1290,146 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://qunovixtech.com/assets/blog/water-sort-hints-undo.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/turn-camera-cutout-into-button/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/turn-camera-cutout-into-button.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/notch-gestures-what-to-map/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/notch-gestures-what-to-map.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/accessibility-service-explained/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/accessibility-service-explained.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/how-to-take-screenshot-on-android/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/how-to-take-screenshot-on-android.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/flashlight-shortcut-android/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/flashlight-shortcut-android.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/stop-android-killing-background-apps/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/stop-android-killing-background-apps.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/one-handed-android-shortcuts/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/one-handed-android-shortcuts.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/context-aware-shortcuts-android/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/context-aware-shortcuts-android.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/notch-vs-punch-hole/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/notch-vs-punch-hole.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/control-music-with-gestures-android/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/control-music-with-gestures-android.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/how-to-play-tile-match/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/how-to-play-tile-match.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/tile-match-tips/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/tile-match-tips.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/tile-match-layered-boards/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/tile-match-layered-boards.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/tile-match-boosters/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/tile-match-boosters.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/memory-match-tips/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/memory-match-tips.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/mahjong-vs-triple-tile-match/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/mahjong-vs-triple-tile-match.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/tile-match-mistakes-beginners/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/tile-match-mistakes-beginners.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/matching-games-and-memory/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/matching-games-and-memory.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/puzzle-games-for-commute/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/puzzle-games-for-commute.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://qunovixtech.com/blog/tile-match-levels-get-harder/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://qunovixtech.com/assets/blog/tile-match-levels-get-harder.webp</image:loc></image:image>
   </url>
   <!-- blog:end -->
 </urlset>

@@ -461,3 +461,11 @@ footer{position:relative;z-index:2;border-top:1.5px solid var(--ink);padding:56p
   .d-title{gap:16px}
   .faq details p{padding-right:4px}
 }
+
+/* ───── Landscape screenshots (e.g. ArcNotch) ───── */
+.g-item.wide{flex-basis:clamp(300px,46vw,560px);aspect-ratio:16/9}
+.g-item.wide img{object-position:center}
+.poster:has(.shot.wide){align-items:center;padding-bottom:clamp(28px,5vw,64px)}
+.poster .shot.wide{width:100%;aspect-ratio:16/9;border-radius:16px;transform:none}
+.poster:hover .shot.wide{transform:scale(1.02)}
+.poster .shot.wide img{object-position:center}

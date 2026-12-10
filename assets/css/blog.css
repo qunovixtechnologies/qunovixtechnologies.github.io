@@ -80,6 +80,8 @@
 .prose tr:last-child td{border-bottom:0}
 .b-shot{margin:1.8em auto;max-width:300px;text-align:center}
 .b-shot img{width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 24px 40px -28px rgba(23,20,15,.5)}
+.b-shot.wide{max-width:100%}
+.b-shot.wide img{border-radius:16px}
 .b-shot figcaption{font-size:14px;color:var(--ink-3);margin-top:10px;line-height:1.4}
 
 .b-app{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;margin:2.2em 0;padding:24px;border-radius:var(--radius);background:var(--app);border:1px solid color-mix(in srgb,var(--app-deep) 25%,transparent)}

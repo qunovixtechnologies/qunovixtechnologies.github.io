@@ -63,8 +63,30 @@ APPS = {
     "habitmotive": dict(name="HabitMotive", full="HabitMotive: Habit Tracker", icon="habitmotive-icon.webp", bg="#E7E0F7", deep="#7C5CC4", pkg="com.qunovixtechnologies.habit_loop", cat="Habits", blurb="Habits, tasks, mood, money, focus and a journal in one calm, ad-free app.", topic="Habit science, routines, focus and mood-tracking guides from the team behind HabitMotive."),
     "lensdesk": dict(name="LensDesk", full="LensDesk-Photographer Calendar", icon="lensdesk-icon.webp", bg="#DCDDFB", deep="#4F46E5", pkg="com.qunovixtechnologies.lensdesk", cat="Photography business", blurb="A booking calendar for photographers: shoots, clients, payments and reminders.", topic="Booking, client and payment guides for working photographers, from the team behind LensDesk."),
     "color-flow": dict(name="Color Flow", full="Color Flow - Water Sort Puzzle", icon="colorflow-icon.webp", bg="#CDEFF7", deep="#0A8FB8", pkg="com.qunovixtechnologies.colorflow", cat="Water sort puzzle", blurb="Pour and sort coloured water until every bottle holds one shade.", topic="Water sort strategy, tips and puzzle guides from the team behind Color Flow."),
+    "arcnotch": dict(name="ArcNotch", full="Arc Notch: Touch The Notch", icon="arcnotch-icon.webp", bg="#FBE3D6", deep="#E8541E", pkg="com.qunovixtechnologies.arcnotch", cat="Notch & shortcuts", blurb="Tap, double-tap, long-press or swipe your camera cutout to run 56 quick actions.", topic="Guides to notch gestures, Android shortcuts, permissions and battery settings, from the team behind ArcNotch."),
+    "tile-marveller": dict(name="Tile Marveller", full="Tile Marveller: Match Puzzle", icon="tilemarveller-icon.webp", bg="#FFF0C2", deep="#D98A00", pkg="com.qunovixtechnologies.tilemarveller", cat="Tile matching", blurb="Match three tiles, clear layered boards and collect world landmarks, offline.", topic="Triple tile match strategy, booster tips and puzzle guides from the team behind Tile Marveller."),
 }
 APP_ORDER = list(APPS)
+
+# privacy policy and terms page for each app (used for site footers)
+POLICIES = {
+    "my-diary": ("privacy_policy_mydiary.html", "terms_and_conditions_mydiary.html"),
+    "to-do-list": ("privacy_policy_todolist.html", "terms_and_conditions_todolist.html"),
+    "weighttrack": ("privacy_policy_weightrack.html", "terms_and_conditions_weightrack.html"),
+    "bmi-calculator": ("privacy_policy_bmi_calculator.html", "terms_and_conditions_bmi_calculator.html"),
+    "financial-calculator-india": ("privacy_policy.html", "terms_and_conditions.html"),
+    "block-trails": ("privacy_policy_blocktrails.html", "terms_and_conditions_blocktrails.html"),
+    "amaze-blast": ("privacy_policy_arrownest.html", "terms_and_conditions_arrownest.html"),
+    "english-to-hindi-translator": ("privacy_policy_EnglishToHindiTranslator.html", "terms_and_conditions_EnglishToHindiTranslator.html"),
+    "kids-english": ("privacy_policy_kidsenglish.html", "terms_and_conditions_kidsenglish.html"),
+    "habitmotive": ("privacy_policy_habitloop.html", "terms_and_conditions_habitloop.html"),
+    "lensdesk": ("privacy_policy_lensedesk.html", "terms_and_conditions_lensedesk.html"),
+    "color-flow": ("privacy_policy_colorflow.html", "terms_and_conditions_colorflow.html"),
+    "arcnotch": ("privacy_policy_arcnotch.html", "terms_and_conditions_arcnotch.html"),
+    "tile-marveller": ("privacy_policy_tilemarveller.html", "terms_and_conditions_tilemarveller.html"),
+}
+# short names used in site footers
+SHORT = {"financial-calculator-india": "FinCalc India", "english-to-hindi-translator": "English To Hindi"}
 
 BRAND = '<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#17140F"/><circle cx="15" cy="15" r="7.2" fill="none" stroke="#F3EEE4" stroke-width="2.6"/><path d="M18.6 18.6 24 24" stroke="#FF4F1F" stroke-width="3" stroke-linecap="round"/></svg>'
 PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Z" fill="#00D7FE"/><path d="m16.8 8.6-3.4 3.4-9.8-9.8c.3-.2.8-.2 1.2 0l12 6.4Z" fill="#00F076"/><path d="m16.8 15.4-12 6.4c-.4.2-.9.2-1.2 0l9.8-9.8 3.4 3.4Z" fill="#FF3A44"/><path d="m20.4 13.3-3.6 2.1-3.4-3.4 3.4-3.4 3.6 2.1c.9.6.9 2 0 2.6Z" fill="#FFD500"/></svg>'
@@ -176,8 +198,11 @@ def render_body(p) -> str:
         if n not in shots(app):
             sys.exit(f"{p['slug']}: screenshot {n} missing for {app}")
         cap_html = f"<figcaption>{esc(cap)}</figcaption>" if cap else ""
-        return (f'\n<figure class="b-shot"><img src="/assets/apps/{app}/shot-{n}.webp" alt="{esc(alt)}" '
-                f'loading="lazy" width="380" height="676">{cap_html}</figure>\n')
+        with Image.open(ROOT / "assets" / "apps" / app / f"shot-{n}.webp") as im:
+            w, h = im.size
+        cls = "b-shot wide" if w > h else "b-shot"
+        return (f'\n<figure class="{cls}"><img src="/assets/apps/{app}/shot-{n}.webp" alt="{esc(alt)}" '
+                f'loading="lazy" width="{w}" height="{h}">{cap_html}</figure>\n')
 
     body = re.sub(r'!\[([^\]]*)\]\(shot:(\d+)(?: "([^"]*)")?\)', shot, body)
     if "[[app]]" not in body:
@@ -248,15 +273,19 @@ def make_image(p):
     # screenshot
     n = int(p.get("shot") or shots(app)[0])
     sh = Image.open(ROOT / "assets/apps" / app / f"shot-{n}.webp").convert("RGB")
-    sh_h = 560
-    sh = sh.resize((round(sh.width * sh_h / sh.height), sh_h))
+    if sh.width > sh.height:  # landscape screenshot: fit by width, centre vertically
+        sh = sh.resize((560, round(sh.height * 560 / sh.width)))
+    else:
+        sh = sh.resize((round(sh.width * 560 / sh.height), 560))
+    sh_h = sh.height
+    top = (H - sh_h) // 2
     mask = Image.new("L", sh.size, 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, sh.width, sh.height), radius=28, fill=255)
     x = W - sh.width - 70
     shadow = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(shadow).rounded_rectangle((x + 6, 48, x + sh.width + 6, 48 + sh_h + 10), radius=30, fill=120)
+    ImageDraw.Draw(shadow).rounded_rectangle((x + 6, top + 13, x + sh.width + 6, top + sh_h + 23), radius=30, fill=120)
     im.paste((23, 20, 15), (0, 0), shadow.filter(ImageFilter.GaussianBlur(18)))
-    im.paste(sh, (x, 35), mask)
+    im.paste(sh, (x, top), mask)
     # icon + label
     ic = Image.open(ROOT / "assets/apps" / a["icon"]).convert("RGBA").resize((64, 64))
     im.paste(ic, (64, 60), ic)
@@ -640,10 +669,19 @@ def inject_site(posts):
 </section>'''
         s = _replace_block(s, "blog-guides", sec, '<section class="sec" id="more">')
         f.write_text(s, encoding="utf-8", newline="\n")
-    # footer link to the blog on homepage and app pages
+    # footer link to the blog, and app / policy / terms lists, on homepage and app pages
     tm = "<span>Android and Google Play are trademarks of Google LLC.</span>"
+    nm = lambda a: SHORT.get(a, APPS[a]["name"])
+    cols = {
+        "Apps": "".join(f'<li><a href="/apps/{a}/">{esc(nm(a))}</a></li>' for a in APP_ORDER),
+        "Privacy policies": "".join(f'<li><a href="/{POLICIES[a][0]}">{esc(nm(a))}</a></li>' for a in APP_ORDER),
+        "Terms": "".join(f'<li><a href="/{POLICIES[a][1]}">{esc(nm(a))}</a></li>' for a in APP_ORDER),
+    }
     for f in [ROOT / "index.html"] + [ROOT / "apps" / a / "index.html" for a in APP_ORDER]:
         s = f.read_text(encoding="utf-8")
+        for h, items in cols.items():
+            s = re.sub(rf"(<h5>{h}</h5>\s*<ul>).*?(\s*</ul>)", lambda m: m.group(1) + items + m.group(2), s, count=1, flags=re.S)
+        f.write_text(s, encoding="utf-8", newline="\n")
         if 'class="foot-blog"' not in s:
             s = s.replace(tm, '<span class="foot-blog"><a href="/blog/">Blog</a> · <a href="/blog/feed.xml">RSS</a></span>\n      ' + tm, 1)
             f.write_text(s, encoding="utf-8", newline="\n")
